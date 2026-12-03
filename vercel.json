@@ -12,7 +12,10 @@
     },
     "app/api/verify-fno-list/route.ts": {
       "maxDuration": 60
-    }
+    },
+	"app/api/get-current-token/route.ts": { 
+		"maxDuration": 30 
+	}
   },
   "build": {
     "env": {
